@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
 <title id="title">用代码，搭一间动效工作室</title>
-<desc id="desc">47 个 GitHub 仓库，分为动画与编排、3D 与场景、物理与手绘、声音与剪辑、渲染与交付，构成从想法到导出的动效工作流。</desc>
+<desc id="desc">48 个 GitHub 仓库，分为动画与编排、3D 与场景、物理与手绘、声音与剪辑、渲染与交付，构成从想法到导出的动效工作流。</desc>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1L6 4L1 7" fill="none" stroke="#23765F" stroke-width="1.2"/></marker></defs>
 <rect width="1920" height="1080" fill="#F7F8F3"/>
 <style>text{font-family:'Noto Sans CJK SC','PingFang SC',sans-serif;fill:#192C28}.en{font-family:Arial,'Noto Sans CJK SC',sans-serif}.muted{fill:#64726C}.green{fill:#23765F}.sketch{fill:none;stroke:#23765F;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.fine{fill:none;stroke:#CCD4CD;stroke-width:1.2;stroke-linecap:round}</style>
 <text x="64" y="54" font-size="16" font-weight="700" class="en green" letter-spacing="2.5">MOTION WITH CODE</text>
 <path d="M285 47H352" class="fine" />
-<text x="370" y="54" font-size="16" font-weight="400" class="muted">47 个 GitHub 仓库 · 一张工作流地图</text>
+<text x="370" y="54" font-size="16" font-weight="400" class="muted">48 个 GitHub 仓库 · 一张工作流地图</text>
 <text x="61" y="151" font-size="70" font-weight="700" class="">用代码，搭一间动效工作室</text>
 <text x="65" y="206" font-size="25" font-weight="400" class="muted">从动画、物理到 3D，从声音、剪辑到最终交付。</text>
 <g transform="translate(1490,62)">
@@ -213,13 +213,16 @@
 <text x="1516" y="704" font-size="13" font-weight="500" class="en green">32</text>
 <text x="1550" y="704" font-size="20" font-weight="700" class="en">Palmier Pro</text>
 <text x="1550" y="718" font-size="14" font-weight="400" class="muted">支持 MCP 的 macOS 时间线</text>
-<text x="1516" y="734" font-size="12" font-weight="700" class="muted" letter-spacing="1.2">渲染与交付</text>
-<text x="1516" y="756" font-size="13" font-weight="500" class="en green">20</text>
-<text x="1550" y="756" font-size="20" font-weight="700" class="en">RIFE</text>
-<text x="1550" y="770" font-size="14" font-weight="400" class="muted">视频补帧与慢动作</text>
-<text x="1516" y="790" font-size="13" font-weight="500" class="en green">22</text>
-<text x="1550" y="790" font-size="20" font-weight="700" class="en">FFmpeg</text>
-<text x="1550" y="804" font-size="14" font-weight="400" class="muted">视频编码与最终导出</text>
+<text x="1516" y="738" font-size="13" font-weight="500" class="en green">50</text>
+<text x="1550" y="738" font-size="20" font-weight="700" class="en">Maestro MCP</text>
+<text x="1550" y="752" font-size="14" font-weight="400" class="muted">按简报生成带字幕的短片</text>
+<text x="1516" y="768" font-size="12" font-weight="700" class="muted" letter-spacing="1.2">渲染与交付</text>
+<text x="1516" y="790" font-size="13" font-weight="500" class="en green">20</text>
+<text x="1550" y="790" font-size="20" font-weight="700" class="en">RIFE</text>
+<text x="1550" y="804" font-size="14" font-weight="400" class="muted">视频补帧与慢动作</text>
+<text x="1516" y="824" font-size="13" font-weight="500" class="en green">22</text>
+<text x="1550" y="824" font-size="20" font-weight="700" class="en">FFmpeg</text>
+<text x="1550" y="838" font-size="14" font-weight="400" class="muted">视频编码与最终导出</text>
 <path d="M64 902H1856" class="fine" />
 <text x="64" y="949" font-size="20" font-weight="700" class="">把工具连成工作流</text>
 <circle cx="397" cy="941" r="6" class="sketch" fill="#F7F8F3"/>

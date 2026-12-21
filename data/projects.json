@@ -1118,6 +1118,31 @@
       "use_case_en": "Make a kinetic typography study or an interactive procedural pattern that changes each frame.",
       "use_case_zh": "制作动态字体练习，或编写逐帧变化并响应鼠标的程序化图案",
       "guide_url": "https://p5js.org/reference/p5/draw/"
+    },
+    {
+      "number": 50,
+      "name": "Maestro MCP",
+      "repository": "AceDataCloud/MaestroMCP",
+      "category": "audio",
+      "source_url": "https://github.com/AceDataCloud/MaestroMCP",
+      "description_en": "Maestro MCP connects an AI client to a video-production service that assembles media, voiceover, music, and captions from a brief. The MCP client can check the render using the original task ID.",
+      "description_zh": "Maestro MCP 将 AI 客户端接入视频制作服务，可按简报组织素材、旁白、音乐和字幕，并用原任务 ID 查回渲染结果",
+      "license": {
+        "label": "MIT (MCP adapter)",
+        "source_url": "https://github.com/AceDataCloud/MaestroMCP/blob/main/LICENSE",
+        "verified": true,
+        "note_en": "The MCP adapter is MIT-licensed. Local and hosted connections both use the metered Ace Data Cloud API.",
+        "note_zh": "MCP 适配器采用 MIT 许可。本地和托管连接都使用 Ace Data Cloud 的按量计费 API"
+      },
+      "banner": {
+        "image_url": "https://opengraph.githubassets.com/5559cea05a16a4b599fdce4230c0c85574ed1ba75faf417f12fc4cac91f66c7c/AceDataCloud/MaestroMCP",
+        "source_page": "https://github.com/AceDataCloud/MaestroMCP",
+        "kind": "github-generated-repository-preview"
+      },
+      "checked_on": "2026-12-21",
+      "use_case_en": "Generate a short captioned product walkthrough and retrieve the finished render by task ID after the workstation reconnects.",
+      "use_case_zh": "生成一支带字幕的产品演示短片，工作站恢复连接后按任务 ID 查回渲染结果",
+      "guide_url": "https://docs.acedata.cloud/en/mcp/maestro"
     }
   ]
 }
