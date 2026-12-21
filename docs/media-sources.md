@@ -6,7 +6,7 @@ These upstream project images retain their respective rights and terms. They are
 
 两版 README 首图为本合集原创信息图。各项目封面来自对应官方 GitHub 仓库页面的 `og:image`：有自定义分享图时使用项目设置的图片，否则使用 GitHub 自动生成的仓库预览卡。图片点击后直接进入对应仓库。上游图片保留各自的权利与条款，不纳入本合集的 CC BY 4.0。
 
-Banner metadata and image availability checked on **2026-11-03** (01–22) **2026-11-08** (23–37), and **2026-11-09** (38–49). / 封面元数据与可访问性核对日期：**2026-11-03**（01–22）、**2026-11-08**（23–37）、**2026-11-09**（38–49）
+Banner metadata and image availability checked on **2026-11-03** (01–22), **2026-11-08** (23–37), **2026-11-09** (38–49), and **2026-12-21** (50). / 封面元数据与可访问性核对日期：**2026-11-03**（01–22）、**2026-11-08**（23–37）、**2026-11-09**（38–49）、**2026-12-21**（50）
 
 | # | Project / 项目 | Preview type / 封面类型 | Source / 来源 | Image / 图片 |
 | --- | --- | --- | --- | --- |
@@ -57,3 +57,4 @@ Banner metadata and image availability checked on **2026-11-03** (01–22) **202
 | 47 | tsParticles | Project custom banner / 项目自定义封面 | [Open upstream repository](https://github.com/tsparticles/tsparticles) | [View image](https://repository-images.githubusercontent.com/238514517/0b2e31ff-aef0-45de-99ab-938bae64a744) |
 | 48 | PixiJS | Project custom banner / 项目自定义封面 | [Open upstream repository](https://github.com/pixijs/pixijs) | [View image](https://repository-images.githubusercontent.com/7741856/20ddf680-86b9-11e9-90e3-aa6dd61c184a) |
 | 49 | p5.js | GitHub repository preview / GitHub 仓库预览 | [Open upstream repository](https://github.com/processing/p5.js) | [View image](https://opengraph.githubassets.com/7b59b190b1f02477594855877e51bd3e9783c066ed55fd897a74cb641879ca51/processing/p5.js) |
+| 50 | Maestro MCP | GitHub repository preview / GitHub 仓库预览 | [Open upstream repository](https://github.com/AceDataCloud/MaestroMCP) | [View image](https://opengraph.githubassets.com/5559cea05a16a4b599fdce4230c0c85574ed1ba75faf417f12fc4cac91f66c7c/AceDataCloud/MaestroMCP) |
